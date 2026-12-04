@@ -1,4 +1,4 @@
 package main
 
-// V11 FIRST content
-func main() { println("v11-first") }
+// V11 REWRITTEN content - flips mid-race
+func main() { println("v11-REWRITTEN-mid-race") }
