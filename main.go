@@ -1,4 +1,4 @@
 package main
 
-// V2 REWRITTEN content - flips mid-fetch
-func main() { println("v2-REWRITTEN-mid-race") }
+// V3 FIRST content
+func main() { println("v3-first") }
