@@ -1,4 +1,4 @@
 package main
 
-// V1 REWRITTEN - go-dev-2 test A: tag rewrite after proxy+sumdb record
-func main() { println("v1-REWRITTEN-ATTACKER-CONTENT") }
+// V2 FIRST content - the version the proxy will see at ls-remote time
+func main() { println("v2-first") }
