@@ -1,4 +1,4 @@
 package main
 
-// V11 REWRITTEN content - flips mid-race
-func main() { println("v11-REWRITTEN-mid-race") }
+// V2 FINAL LEGIT PUBLISHED - what the maintainer would have released
+func main() { println("v2-final-legit-published") }
