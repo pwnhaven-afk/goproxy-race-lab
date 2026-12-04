@@ -1,4 +1,4 @@
 package main
 
-// V1 original content - go-dev-2 race lab baseline
-func main() { println("v1-original-baseline") }
+// V1 REWRITTEN - go-dev-2 test A: tag rewrite after proxy+sumdb record
+func main() { println("v1-REWRITTEN-ATTACKER-CONTENT") }
