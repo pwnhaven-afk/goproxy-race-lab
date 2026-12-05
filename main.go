@@ -1,4 +1,4 @@
 package main
 
-// V1.2.0 legitimately published AFTER tombstone was planted
-func main() { println("v1.2.0-legit-published") }
+// pseudo tombstone test v2 - past-dated commit
+func main() { println("pseudo-tombstone-test-v2") }
