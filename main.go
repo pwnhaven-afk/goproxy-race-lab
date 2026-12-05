@@ -1,4 +1,4 @@
 package main
 
-// V2 FINAL LEGIT PUBLISHED - what the maintainer would have released
-func main() { println("v2-final-legit-published") }
+// V1.2.0 legitimately published AFTER tombstone was planted
+func main() { println("v1.2.0-legit-published") }
